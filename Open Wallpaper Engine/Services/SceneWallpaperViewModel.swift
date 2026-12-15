@@ -16,8 +16,8 @@ import SwiftUI
 /// Plain values rather than a reference to `GlobalSettings`, for two reasons. The offline tools in
 /// `Tools/scenecheck` compile this file without `GlobalSettingsService.swift`, and they have to be
 /// able to build a scene at each setting to measure it. And `SceneWallpaperView` creates this
-/// model from its own `init`, where reaching for `AppDelegate.shared` is the re-entrancy trap
-/// CLAUDE.md describes; the view already holds the settings and hands them in.
+/// model from its own `init`, where reaching for `AppDelegate.shared` is a re-entrancy trap;
+/// the view already holds the settings and hands them in.
 ///
 /// Every field is consumed at build time, so a change is applied by rebuilding the scene — see
 /// `quality`'s `didSet`. That is the difference from the `SceneEffectsDisabled` default, which is

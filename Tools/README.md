@@ -102,7 +102,7 @@ looks like it says:
   on none.
 - **`render` does not advance the keyframe evaluator, so `mov` has never measured one.** It calls
   `SKRenderer.update(atTime:)` once, at t=0, and that is the only tick the scene would get anyway — the
-  trap CLAUDE.md documents, which `scene-cost` works around by calling
+  first-tick gap described under `render` above, which `scene-cost` works around by calling
   `(scene as? WallpaperSKScene)?.update(_:)` by hand and this tool simply never did. `mov` is
   therefore measuring particles alone. Adding that one call beside the existing
   `renderer.update` fixes it: Mitsubishi Lancer X goes from `mov=0.00` to `mov=76.74`, and because

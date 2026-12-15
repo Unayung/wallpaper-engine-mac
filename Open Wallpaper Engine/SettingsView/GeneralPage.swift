@@ -197,8 +197,8 @@ struct GeneralPage: SettingsPage {
             note = "The chosen folder \(custom) does not exist, so the default location is used."
         } else if resolved == nil {
             // Why it matters, in the user's terms: scenes reference models/util, materials/util and
-            // particles/presets from this library without bundling them (CLAUDE.md, Scene
-            // wallpapers), so those layers are missing rather than wrong.
+            // particles/presets from this library without bundling them, so those layers are
+            // missing rather than wrong.
             note = "Not found. Scene layers that use Wallpaper Engine's shared models, materials and particle presets will be missing. Install Wallpaper Engine with Steam, or choose its assets folder."
         } else {
             note = nil
