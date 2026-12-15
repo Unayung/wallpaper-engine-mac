@@ -11,6 +11,7 @@ A patched fork of [Open Wallpaper Engine](https://github.com/MrWindDog/wallpaper
 
 ## Related Projects
 
+- **[Open Wallpaper Engine for macOS (1.0 beta)](https://github.com/deepratna-awale/open-wallpaper-engine-mac)** — An actively maintained continuation of this fork by [deepratna-awale](https://github.com/deepratna-awale), with a native Metal renderer, built-in Steam Workshop, a wallpaper editor and signed releases. Needs macOS 14 Sonoma or later. Website: [openwallpaperengine.app](https://openwallpaperengine.app/).
 - **[Open Wallpaper Engine for Linux](https://github.com/Unayung/simple-linux-wallpaperengine-gui)** — A PyQt6 GUI for [linux-wallpaperengine](https://github.com/Almamu/linux-wallpaperengine), with Steam Workshop integration and UI design ported from this macOS version.
 
 ## Credits

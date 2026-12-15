@@ -11,6 +11,7 @@ Open Wallpaper Engine（修補版）
 
 ## 相關專案
 
+- **[Open Wallpaper Engine for macOS（1.0 beta）](https://github.com/deepratna-awale/open-wallpaper-engine-mac)** — [deepratna-awale](https://github.com/deepratna-awale) 接手本 fork 持續維護的版本，有原生 Metal 渲染器、內建 Steam 工作坊、桌布編輯器和簽章過的安裝檔。需要 macOS 14 Sonoma 以上。網站：[openwallpaperengine.app](https://openwallpaperengine.app/)。
 - **[Open Wallpaper Engine for Linux](https://github.com/Unayung/simple-linux-wallpaperengine-gui)** — 基於 [linux-wallpaperengine](https://github.com/Almamu/linux-wallpaperengine) 的 PyQt6 圖形介面，Steam 工作坊整合與 UI 設計移植自本 macOS 版本。
 
 ## 致謝

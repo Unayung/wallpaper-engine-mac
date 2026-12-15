@@ -11,6 +11,7 @@ Open Wallpaper Engine（パッチ版）
 
 ## 関連プロジェクト
 
+- **[Open Wallpaper Engine for macOS (1.0 beta)](https://github.com/deepratna-awale/open-wallpaper-engine-mac)** — [deepratna-awale](https://github.com/deepratna-awale) が本フォークを引き継いで継続的にメンテナンスしているバージョン。ネイティブ Metal レンダラー、Steam Workshop 内蔵、壁紙エディター、署名済みリリースを備えています。macOS 14 Sonoma 以降が必要です。ウェブサイト：[openwallpaperengine.app](https://openwallpaperengine.app/)。
 - **[Open Wallpaper Engine for Linux](https://github.com/Unayung/simple-linux-wallpaperengine-gui)** — [linux-wallpaperengine](https://github.com/Almamu/linux-wallpaperengine) 向けの PyQt6 GUI。Steam Workshop 統合と UI デザインは本 macOS バージョンから移植されました。
 
 ## クレジット
